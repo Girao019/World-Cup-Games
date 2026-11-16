@@ -1,6 +1,6 @@
 {
   "source": "https://www.fpak.pt/calendario",
-  "count": 203,
+  "count": 198,
   "events": [
     {
       "start": "2026-01-17",
@@ -1250,13 +1250,6 @@
     },
     {
       "start": "2026-11-13",
-      "end": "2026-11-15",
-      "discipline": "CPTT",
-      "name": "Baja TT de Castelo Branco",
-      "url": "https://www.fpak.pt/calendario/2026-11-13-baja-tt-de-castelo-branco"
-    },
-    {
-      "start": "2026-11-13",
       "end": "2026-11-14",
       "discipline": "CPRH",
       "name": "Camélias Classic by bilstein group",
@@ -1268,20 +1261,6 @@
       "discipline": "V Ex",
       "name": "Caterham Festival",
       "url": "https://www.fpak.pt/calendario/2026-11-13-caterham-festival"
-    },
-    {
-      "start": "2026-11-14",
-      "end": "2026-11-15",
-      "discipline": "CPT 4x4",
-      "name": "Campeonato Portugal Trial 4x4 Paredes",
-      "url": "https://www.fpak.pt/calendario/2026-11-14-campeonato-portugal-trial-4x4-paredes"
-    },
-    {
-      "start": "2026-11-14",
-      "end": "2026-11-15",
-      "discipline": "RSERIES",
-      "name": "Portugal Rally Series - Fafe",
-      "url": "https://www.fpak.pt/calendario/2026-11-14-portugal-rally-series-fafe"
     },
     {
       "start": "2026-11-14",
@@ -1310,13 +1289,6 @@
       "discipline": "CPR",
       "name": "Rallye Vidreiro Centro de Portugal",
       "url": "https://www.fpak.pt/calendario/2026-11-20-rallye-vidreiro-centro-de-portugal"
-    },
-    {
-      "start": "2026-11-21",
-      "end": "2026-11-22",
-      "discipline": "CPVC",
-      "name": "Campeonato de Portugal de Velocidade de Clássicos",
-      "url": "https://www.fpak.pt/calendario/2026-11-21-campeonato-de-portugal-de-velocidade-de-classicos"
     },
     {
       "start": "2026-11-21",
@@ -1394,13 +1366,6 @@
       "discipline": "CProR",
       "name": "Águeda Rali Travocar",
       "url": "https://www.fpak.pt/calendario/2026-12-05-agueda-rali-travocar"
-    },
-    {
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "discipline": "REGEx",
-      "name": "15º CAM / KIB Festival Motorsport",
-      "url": "https://www.fpak.pt/calendario/2026-12-12-15o-cam-kib-festival-motorsport"
     },
     {
       "start": "2026-12-12",
