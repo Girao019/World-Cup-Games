@@ -1,7 +1,224 @@
 {
   "source": "https://www.fpak.pt/calendario",
-  "count": 166,
+  "count": 200,
   "events": [
+    {
+      "start": "2026-01-17",
+      "end": "2026-01-18",
+      "discipline": "V Ex",
+      "name": "GT Winter Series",
+      "url": "https://www.fpak.pt/calendario/2026-01-17-gt-winter-series"
+    },
+    {
+      "start": "2026-01-20",
+      "end": "2026-01-23",
+      "discipline": "V Ex",
+      "name": "GT Winter Series Test Days",
+      "url": "https://www.fpak.pt/calendario/2026-01-20-gt-winter-series-test-days"
+    },
+    {
+      "start": "2026-01-24",
+      "end": "2026-01-25",
+      "discipline": "V Ex",
+      "name": "GT Winter Series",
+      "url": "https://www.fpak.pt/calendario/2026-01-24-gt-winter-series"
+    },
+    {
+      "start": "2026-01-24",
+      "end": "2026-01-25",
+      "discipline": "V Ex",
+      "name": "PSCSE Winter Series",
+      "url": "https://www.fpak.pt/calendario/2026-01-24-pscse-winter-series"
+    },
+    {
+      "start": "2026-01-29",
+      "end": "2026-01-31",
+      "discipline": "V Ex",
+      "name": "Porsche Sprint Challenge Southern Europe - Estoril Round",
+      "url": "https://www.fpak.pt/calendario/2026-01-29-porsche-sprint-challenge-southern-europe-estoril-round"
+    },
+    {
+      "start": "2026-02-06",
+      "end": "2026-02-07",
+      "discipline": "TRRAMAK",
+      "name": "Rampa Regional da Camacha / IC Publicidade",
+      "url": "https://www.fpak.pt/calendario/2026-02-06-rampa-regional-da-camacha-ic-publicidade"
+    },
+    {
+      "start": "2026-02-07",
+      "end": "2026-02-08",
+      "discipline": "V Ex",
+      "name": "6h Winter Series - Portimão",
+      "url": "https://www.fpak.pt/calendario/2026-02-07-6h-winter-series-portimao"
+    },
+    {
+      "start": "2026-02-14",
+      "end": "2026-02-15",
+      "discipline": "UWC",
+      "name": "Ultimate Winter Cup",
+      "url": "https://www.fpak.pt/calendario/2026-02-14-ultimate-winter-cup"
+    },
+    {
+      "start": "2026-02-20",
+      "end": "2026-02-22",
+      "discipline": "V Ex",
+      "name": "F4 Spain Winter Series",
+      "url": "https://www.fpak.pt/calendario/2026-02-20-f4-spain-winter-series"
+    },
+    {
+      "start": "2026-02-21",
+      "end": "2026-02-22",
+      "discipline": "PER Ex",
+      "name": "47º Rali à Lampreia",
+      "url": "https://www.fpak.pt/calendario/2026-02-21-47o-rali-lampreia"
+    },
+    {
+      "start": "2026-02-26",
+      "end": "2026-03-01",
+      "discipline": "CPTT",
+      "name": "ESC Online Baja Montes Alentejanos",
+      "url": "https://www.fpak.pt/calendario/2026-02-26-esc-online-baja-montes-alentejanos"
+    },
+    {
+      "start": "2026-03-06",
+      "end": "2026-03-07",
+      "discipline": "TRRAMAK",
+      "name": "Rampa Regional da Ponta do Sol",
+      "url": "https://www.fpak.pt/calendario/2026-03-06-rampa-regional-da-ponta-do-sol"
+    },
+    {
+      "start": "2026-03-07",
+      "end": "2026-03-08",
+      "discipline": "CPK",
+      "name": "CPK Viana do Castelo - 1ª Prova",
+      "url": "https://www.fpak.pt/calendario/2026-03-07-cpk-viana-do-castelo-1a-prova"
+    },
+    {
+      "start": "2026-03-13",
+      "end": "2026-03-14",
+      "discipline": "CAR",
+      "name": "II Rallye Capital do Queijo | Fajãs",
+      "url": "https://www.fpak.pt/calendario/2026-03-13-ii-rallye-capital-do-queijo-fajas"
+    },
+    {
+      "start": "2026-03-13",
+      "end": "2026-03-15",
+      "discipline": "CPNE",
+      "name": "Oeiras Eco Rally Portugal",
+      "url": "https://www.fpak.pt/calendario/2026-03-13-oeiras-eco-rally-portugal"
+    },
+    {
+      "start": "2026-03-13",
+      "end": "2026-03-14",
+      "discipline": "CRCM",
+      "name": "Rali do Marítimo/Município de Machico 2026",
+      "url": "https://www.fpak.pt/calendario/2026-03-13-rali-do-maritimomunicipio-de-machico-2026"
+    },
+    {
+      "start": "2026-03-14",
+      "end": "2026-03-15",
+      "discipline": "CPT 4x4",
+      "name": "Campeonato Portugal Trial 4x4 Valongo",
+      "url": "https://www.fpak.pt/calendario/2026-03-14-campeonato-portugal-trial-4x4-valongo"
+    },
+    {
+      "start": "2026-03-17",
+      "end": "2026-03-22",
+      "discipline": "W2RC",
+      "name": "BP Ultimate Rally Raid Portugal 2026",
+      "url": "https://www.fpak.pt/calendario/2026-03-17-bp-ultimate-rally-raid-portugal-2026"
+    },
+    {
+      "start": "2026-03-21",
+      "end": "2026-03-22",
+      "discipline": "RSERIES",
+      "name": "Rally Series Terras de Oiro",
+      "url": "https://www.fpak.pt/calendario/2026-03-21-rally-series-terras-de-oiro"
+    },
+    {
+      "start": "2026-03-27",
+      "end": "2026-03-28",
+      "discipline": "CProR",
+      "name": "Rali Serra da Cabreira",
+      "url": "https://www.fpak.pt/calendario/2026-03-27-rali-serra-da-cabreira"
+    },
+    {
+      "start": "2026-03-28",
+      "end": "2026-03-29",
+      "discipline": "CPD",
+      "name": "1ª Prova CPD Montemor 2026",
+      "url": "https://www.fpak.pt/calendario/2026-03-28-1a-prova-cpd-montemor-2026"
+    },
+    {
+      "start": "2026-03-28",
+      "end": "2026-03-29",
+      "discipline": "CPRx",
+      "name": "Campeonato Portugal de Ralicross - Lousada I",
+      "url": "https://www.fpak.pt/calendario/2026-03-28-campeonato-portugal-de-ralicross-lousada-i"
+    },
+    {
+      "start": "2026-03-28",
+      "end": "2026-03-29",
+      "discipline": "RtxMC",
+      "name": "RMC Portugal 2026 - Braga",
+      "url": "https://www.fpak.pt/calendario/2026-03-28-rmc-portugal-2026-braga"
+    },
+    {
+      "start": "2026-03-28",
+      "end": "2026-03-29",
+      "discipline": "CCR",
+      "name": "Rali Cidade Termal",
+      "url": "https://www.fpak.pt/calendario/2026-03-28-rali-cidade-termal"
+    },
+    {
+      "start": "2026-03-28",
+      "end": "2026-03-29",
+      "discipline": "CPM",
+      "name": "Rampa Porca de Murça",
+      "url": "https://www.fpak.pt/calendario/2026-03-28-rampa-porca-de-murca"
+    },
+    {
+      "start": "2026-04-09",
+      "end": "2026-04-11",
+      "discipline": "CNR 2RM",
+      "name": "Historic Rally de Fafe",
+      "url": "https://www.fpak.pt/calendario/2026-04-09-historic-rally-de-fafe"
+    },
+    {
+      "start": "2026-04-10",
+      "end": "2026-04-11",
+      "discipline": "CAR",
+      "name": "1º Rali da Praia",
+      "url": "https://www.fpak.pt/calendario/2026-04-10-1o-rali-da-praia"
+    },
+    {
+      "start": "2026-04-10",
+      "end": "2026-04-11",
+      "discipline": "REG H",
+      "name": "500 Milhas ACP",
+      "url": "https://www.fpak.pt/calendario/2026-04-10-500-milhas-acp"
+    },
+    {
+      "start": "2026-04-10",
+      "end": "2026-04-11",
+      "discipline": "CRCM",
+      "name": "Rali de Santana",
+      "url": "https://www.fpak.pt/calendario/2026-04-10-rali-de-santana"
+    },
+    {
+      "start": "2026-04-11",
+      "end": "2026-04-12",
+      "discipline": "CPT 4x4",
+      "name": "Campeonato Portugal Trial 4x4 - Moimenta/Cinfães",
+      "url": "https://www.fpak.pt/calendario/2026-04-11-campeonato-portugal-trial-4x4-moimentacinfaes"
+    },
+    {
+      "start": "2026-04-11",
+      "end": "2026-04-12",
+      "discipline": "CSR",
+      "name": "Rali de Ourique-Capital do Porco Alentejano - Encivil",
+      "url": "https://www.fpak.pt/calendario/2026-04-11-rali-de-ourique-capital-do-porco-alentejano-encivil"
+    },
     {
       "start": "2026-04-17",
       "end": "2026-04-19",
@@ -15,6 +232,13 @@
       "discipline": "REG H",
       "name": "Norte Classic",
       "url": "https://www.fpak.pt/calendario/2026-04-17-norte-classic"
+    },
+    {
+      "start": "2026-04-17",
+      "end": "2026-04-18",
+      "discipline": "CPR",
+      "name": "Rali Terras D&#039;Aboboreira",
+      "url": "https://www.fpak.pt/calendario/2026-04-17-rali-terras-daboboreira"
     },
     {
       "start": "2026-04-24",
@@ -1109,6 +1333,27 @@
       "url": "https://www.fpak.pt/calendario/2026-11-21-taca-de-portugal-de-ralicross-e-kartcross-sever-do-vouga-2026"
     },
     {
+      "start": "2026-11-26",
+      "end": "2026-11-29",
+      "discipline": "E Ex",
+      "name": "Ultimate CUP Series",
+      "url": "https://www.fpak.pt/calendario/2026-11-26-ultimate-cup-series"
+    },
+    {
+      "start": "2026-11-27",
+      "end": "2026-11-29",
+      "discipline": "CPTT",
+      "name": "Baja de Lagos",
+      "url": "https://www.fpak.pt/calendario/2026-11-27-baja-de-lagos"
+    },
+    {
+      "start": "2026-11-28",
+      "end": "2026-11-29",
+      "discipline": "RR",
+      "name": "Templários Rally Classic",
+      "url": "https://www.fpak.pt/calendario/2026-11-28-templarios-rally-classic"
+    },
+    {
       "start": "2026-12-03",
       "end": "2026-12-06",
       "discipline": "PExTT",
@@ -1118,16 +1363,9 @@
     {
       "start": "2026-12-04",
       "end": "2026-12-06",
-      "discipline": "SSS",
+      "discipline": "SCI",
       "name": "Estoril Endurance Festival",
       "url": "https://www.fpak.pt/calendario/2026-12-04-estoril-endurance-festival"
-    },
-    {
-      "start": "2026-12-04",
-      "end": "2026-12-05",
-      "discipline": "TRRAMAK",
-      "name": "Rampa Regional Cassiano&#039;s Car - Cidade de Machico",
-      "url": "https://www.fpak.pt/calendario/2026-12-04-rampa-regional-cassianos-car-cidade-de-machico"
     },
     {
       "start": "2026-12-05",
@@ -1139,7 +1377,7 @@
     {
       "start": "2026-12-05",
       "end": "2026-12-06",
-      "discipline": "CProR",
+      "discipline": "CCR2RM",
       "name": "Águeda Rali Travocar",
       "url": "https://www.fpak.pt/calendario/2026-12-05-agueda-rali-travocar"
     },
