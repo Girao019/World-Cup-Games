@@ -1,6 +1,6 @@
 {
   "source": "https://www.fpak.pt/calendario",
-  "count": 243,
+  "count": 278,
   "events": [
     {
       "start": "2026-01-17",
@@ -1410,6 +1410,13 @@
       "url": "https://www.fpak.pt/calendario/2026-12-19-c1-eurocup-24-horas-de-portimao"
     },
     {
+      "start": "2027-01-09",
+      "end": "2027-01-23",
+      "discipline": "REGEx",
+      "name": "Dakar Classic 2027",
+      "url": "https://www.fpak.pt/calendario/2027-01-09-dakar-classic-2027"
+    },
+    {
       "start": "2027-01-22",
       "end": "2027-01-24",
       "discipline": "V Ex",
@@ -1424,11 +1431,32 @@
       "url": "https://www.fpak.pt/calendario/2027-01-29-porsche-sprint-challenge-southern-europe"
     },
     {
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "discipline": "TRRAMAK",
+      "name": "Rampa da Camacha / IC Publicidade",
+      "url": "https://www.fpak.pt/calendario/2027-02-19-rampa-da-camacha-ic-publicidade"
+    },
+    {
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "discipline": "RR",
+      "name": "Rali das Camélias",
+      "url": "https://www.fpak.pt/calendario/2027-02-20-rali-das-camelias"
+    },
+    {
       "start": "2027-02-25",
       "end": "2027-02-28",
       "discipline": "CPTT",
       "name": "Baja Montes Alentejanos",
       "url": "https://www.fpak.pt/calendario/2027-02-25-baja-montes-alentejanos"
+    },
+    {
+      "start": "2027-02-27",
+      "end": "2027-02-28",
+      "discipline": "",
+      "name": "Rotax Cup 2027",
+      "url": "https://www.fpak.pt/calendario/2027-02-27-rotax-cup-2027"
     },
     {
       "start": "2027-03-05",
@@ -1438,11 +1466,32 @@
       "url": "https://www.fpak.pt/calendario/2027-03-05-rallye-casinos-do-algarve"
     },
     {
+      "start": "2027-03-05",
+      "end": "2027-03-06",
+      "discipline": "TRRAMAK",
+      "name": "Rampa Regional da Ponta do Sol",
+      "url": "https://www.fpak.pt/calendario/2027-03-05-rampa-regional-da-ponta-do-sol"
+    },
+    {
       "start": "2027-03-12",
       "end": "2027-03-13",
       "discipline": "CAR",
       "name": "III Rallye Capital do Queijo | Fajãs",
       "url": "https://www.fpak.pt/calendario/2027-03-12-iii-rallye-capital-do-queijo-fajas"
+    },
+    {
+      "start": "2027-03-12",
+      "end": "2027-03-13",
+      "discipline": "CRCM",
+      "name": "Rali da Calheta",
+      "url": "https://www.fpak.pt/calendario/2027-03-12-rali-da-calheta"
+    },
+    {
+      "start": "2027-03-13",
+      "end": "2027-03-14",
+      "discipline": "CPT 4x4",
+      "name": "Campeonato Portugal Trial 4x4 Moimenta/Cinfães",
+      "url": "https://www.fpak.pt/calendario/2027-03-13-campeonato-portugal-trial-4x4-moimentacinfaes"
     },
     {
       "start": "2027-03-20",
@@ -1457,6 +1506,13 @@
       "discipline": "CPJR",
       "name": "Rali Terras D&#039;Aboboreira 2027",
       "url": "https://www.fpak.pt/calendario/2027-03-25-rali-terras-daboboreira-2027"
+    },
+    {
+      "start": "2027-04-02",
+      "end": "2027-04-04",
+      "discipline": "RtxMC",
+      "name": "RMC PORTUGAL 2027 - BRAGA",
+      "url": "https://www.fpak.pt/calendario/2027-04-02-rmc-portugal-2027-braga"
     },
     {
       "start": "2027-04-03",
@@ -1480,11 +1536,39 @@
       "url": "https://www.fpak.pt/calendario/2027-04-09-iii-rallye-ponta-delgada"
     },
     {
+      "start": "2027-04-09",
+      "end": "2027-04-10",
+      "discipline": "CRCM",
+      "name": "Rali do Marítimo/Município de Machico 2027",
+      "url": "https://www.fpak.pt/calendario/2027-04-09-rali-do-maritimomunicipio-de-machico-2027"
+    },
+    {
+      "start": "2027-04-17",
+      "end": "2027-04-18",
+      "discipline": "CISET 4x4",
+      "name": "Campeonato Portugal Trial 4x4 Mangualde",
+      "url": "https://www.fpak.pt/calendario/2027-04-17-campeonato-portugal-trial-4x4-mangualde"
+    },
+    {
+      "start": "2027-04-17",
+      "end": "2027-04-18",
+      "discipline": "CPVC",
+      "name": "Campeonato de Portugal de Velocidade de Clássicos - Jarama",
+      "url": "https://www.fpak.pt/calendario/2027-04-17-campeonato-de-portugal-de-velocidade-de-classicos-jarama"
+    },
+    {
       "start": "2027-04-17",
       "end": "2027-04-18",
       "discipline": "CPCM",
       "name": "RAMPA DA PENHA",
       "url": "https://www.fpak.pt/calendario/2027-04-17-rampa-da-penha"
+    },
+    {
+      "start": "2027-04-23",
+      "end": "2027-04-24",
+      "discipline": "TRRAMAK",
+      "name": "Rampa do S. C. Santacruzense / IC Publicidade",
+      "url": "https://www.fpak.pt/calendario/2027-04-23-rampa-do-s-c-santacruzense-ic-publicidade"
     },
     {
       "start": "2027-04-30",
@@ -1515,6 +1599,13 @@
       "url": "https://www.fpak.pt/calendario/2027-05-07-46a-rampa-internacional-da-falperra"
     },
     {
+      "start": "2027-05-07",
+      "end": "2027-05-08",
+      "discipline": "CRCM",
+      "name": "Rali Município de São Vicente",
+      "url": "https://www.fpak.pt/calendario/2027-05-07-rali-municipio-de-sao-vicente"
+    },
+    {
       "start": "2027-05-14",
       "end": "2027-05-15",
       "discipline": "",
@@ -1522,11 +1613,46 @@
       "url": "https://www.fpak.pt/calendario/2027-05-14-bp-ultimate-rally-dos-palacios"
     },
     {
+      "start": "2027-05-15",
+      "end": "2027-05-16",
+      "discipline": "CPT 4x4",
+      "name": "Campeonato Portugal Trial 4x4 Santa Maria da Feira",
+      "url": "https://www.fpak.pt/calendario/2027-05-15-campeonato-portugal-trial-4x4-santa-maria-da-feira"
+    },
+    {
+      "start": "2027-05-15",
+      "end": "2027-05-16",
+      "discipline": "CPVC",
+      "name": "Campeonato de Portugal de Velocidade de Clássicos",
+      "url": "https://www.fpak.pt/calendario/2027-05-15-campeonato-de-portugal-de-velocidade-de-classicos"
+    },
+    {
+      "start": "2027-05-21",
+      "end": "2027-05-22",
+      "discipline": "TRRAMAK",
+      "name": "Rampa Regional Cassiano&#039;s Car",
+      "url": "https://www.fpak.pt/calendario/2027-05-21-rampa-regional-cassianos-car"
+    },
+    {
+      "start": "2027-05-28",
+      "end": "2027-05-30",
+      "discipline": "RtxMC",
+      "name": "RMC PORTUGAL 2027 - BALTAR",
+      "url": "https://www.fpak.pt/calendario/2027-05-28-rmc-portugal-2027-baltar"
+    },
+    {
       "start": "2027-05-29",
       "end": "2027-05-30",
       "discipline": "CPTT",
       "name": "Baja TT Norte de Portugal",
       "url": "https://www.fpak.pt/calendario/2027-05-29-baja-tt-norte-de-portugal"
+    },
+    {
+      "start": "2027-06-04",
+      "end": "2027-06-05",
+      "discipline": "CRCM",
+      "name": "Rali da Ribeira Brava",
+      "url": "https://www.fpak.pt/calendario/2027-06-04-rali-da-ribeira-brava"
     },
     {
       "start": "2027-06-04",
@@ -1557,6 +1683,34 @@
       "url": "https://www.fpak.pt/calendario/2027-06-12-56o-ralicross-sever-do-vouga"
     },
     {
+      "start": "2027-06-18",
+      "end": "2027-06-19",
+      "discipline": "TRRAMAK",
+      "name": "Rampa Regional do Monte / Município do Funchal",
+      "url": "https://www.fpak.pt/calendario/2027-06-18-rampa-regional-do-monte-municipio-do-funchal"
+    },
+    {
+      "start": "2027-06-19",
+      "end": "2027-06-20",
+      "discipline": "CISET 4x4",
+      "name": "Campeonato Portugal Trial 4x4 Cerveira",
+      "url": "https://www.fpak.pt/calendario/2027-06-19-campeonato-portugal-trial-4x4-cerveira"
+    },
+    {
+      "start": "2027-06-25",
+      "end": "2027-06-27",
+      "discipline": "CPV",
+      "name": "56º Circuito Internacional de Vila Real",
+      "url": "https://www.fpak.pt/calendario/2027-06-25-56o-circuito-internacional-de-vila-real"
+    },
+    {
+      "start": "2027-07-02",
+      "end": "2027-07-03",
+      "discipline": "CRCM",
+      "name": "Rali de Santana",
+      "url": "https://www.fpak.pt/calendario/2027-07-02-rali-de-santana"
+    },
+    {
       "start": "2027-07-02",
       "end": "2027-07-03",
       "discipline": "CAR",
@@ -1571,11 +1725,32 @@
       "url": "https://www.fpak.pt/calendario/2027-07-03-rampa-de-santa-marta"
     },
     {
+      "start": "2027-07-10",
+      "end": "2027-07-11",
+      "discipline": "CISET 4x4",
+      "name": "Campeonato Portugal Trial 4x4 Couço",
+      "url": "https://www.fpak.pt/calendario/2027-07-10-campeonato-portugal-trial-4x4-couco"
+    },
+    {
+      "start": "2027-07-16",
+      "end": "2027-07-17",
+      "discipline": "TRRAMAK",
+      "name": "Rampa Regional de São Vicente",
+      "url": "https://www.fpak.pt/calendario/2027-07-16-rampa-regional-de-sao-vicente"
+    },
+    {
       "start": "2027-07-23",
       "end": "2027-07-25",
       "discipline": "CPIRx",
       "name": "Campeonato de Portugal Ralicross Montalegre II",
       "url": "https://www.fpak.pt/calendario/2027-07-23-campeonato-de-portugal-ralicross-montalegre-ii"
+    },
+    {
+      "start": "2027-07-23",
+      "end": "2027-07-25",
+      "discipline": "RtxMC",
+      "name": "RMC PORTUGAL 2027 - PALMELA",
+      "url": "https://www.fpak.pt/calendario/2027-07-23-rmc-portugal-2027-palmela"
     },
     {
       "start": "2027-07-24",
@@ -1600,10 +1775,24 @@
     },
     {
       "start": "2027-09-03",
+      "end": "2027-09-05",
+      "discipline": "RtxMC",
+      "name": "RMC PORTUGAL 2027 - CASTELO BRANCO",
+      "url": "https://www.fpak.pt/calendario/2027-09-03-rmc-portugal-2027-castelo-branco"
+    },
+    {
+      "start": "2027-09-03",
       "end": "2027-09-04",
       "discipline": "CPJR",
       "name": "Rali da Água Transiberico Eurocidade Chaves Veri",
       "url": "https://www.fpak.pt/calendario/2027-09-03-rali-da-agua-transiberico-eurocidade-chaves-veri"
+    },
+    {
+      "start": "2027-09-03",
+      "end": "2027-09-04",
+      "discipline": "TRRAMAK",
+      "name": "Rampa Regional do Porto da Cruz / CS Marítimo",
+      "url": "https://www.fpak.pt/calendario/2027-09-03-rampa-regional-do-porto-da-cruz-cs-maritimo"
     },
     {
       "start": "2027-09-17",
@@ -1634,6 +1823,20 @@
       "url": "https://www.fpak.pt/calendario/2027-09-24-3o-rali-dangra-48o-ilha-lilas"
     },
     {
+      "start": "2027-09-24",
+      "end": "2027-09-25",
+      "discipline": "CRCM",
+      "name": "Rali Municípios de Câmara de Lobos e Funchal",
+      "url": "https://www.fpak.pt/calendario/2027-09-24-rali-municipios-de-camara-de-lobos-e-funchal"
+    },
+    {
+      "start": "2027-09-25",
+      "end": "2027-09-26",
+      "discipline": "CPVC",
+      "name": "Campeonato de Portugal de Velocidade de Clássicos - Monteblanco",
+      "url": "https://www.fpak.pt/calendario/2027-09-25-campeonato-de-portugal-de-velocidade-de-classicos-monteblanco"
+    },
+    {
       "start": "2027-10-01",
       "end": "2027-10-03",
       "discipline": "CPCM",
@@ -1650,9 +1853,23 @@
     {
       "start": "2027-10-15",
       "end": "2027-10-17",
+      "discipline": "RtxMC",
+      "name": "RMC PORTUGAL 2027 - BOMBARRAL",
+      "url": "https://www.fpak.pt/calendario/2027-10-15-rmc-portugal-2027-bombarral"
+    },
+    {
+      "start": "2027-10-15",
+      "end": "2027-10-17",
       "discipline": "CPJR",
       "name": "Rallye 6 Cities North of Portugal",
       "url": "https://www.fpak.pt/calendario/2027-10-15-rallye-6-cities-north-portugal"
+    },
+    {
+      "start": "2027-10-15",
+      "end": "2027-10-16",
+      "discipline": "TRRAMAK",
+      "name": "Rampa Regional do Porto Moniz / Ilha Pneu",
+      "url": "https://www.fpak.pt/calendario/2027-10-15-rampa-regional-do-porto-moniz-ilha-pneu"
     },
     {
       "start": "2027-10-16",
@@ -1683,6 +1900,27 @@
       "url": "https://www.fpak.pt/calendario/2027-11-04-bp-ultimate-baja-portalegre-500"
     },
     {
+      "start": "2027-11-05",
+      "end": "2027-11-06",
+      "discipline": "CRCM",
+      "name": "Rali Porto Santo",
+      "url": "https://www.fpak.pt/calendario/2027-11-05-rali-porto-santo"
+    },
+    {
+      "start": "2027-11-06",
+      "end": "2027-11-07",
+      "discipline": "CPT 4x4",
+      "name": "Campeonato Portugal Trial 4x4 Paredes",
+      "url": "https://www.fpak.pt/calendario/2027-11-06-campeonato-portugal-trial-4x4-paredes"
+    },
+    {
+      "start": "2027-11-06",
+      "end": "2027-11-07",
+      "discipline": "CPVC",
+      "name": "Campeonato de Portugal de Velocidade Clássicos",
+      "url": "https://www.fpak.pt/calendario/2027-11-06-campeonato-de-portugal-de-velocidade-classicos"
+    },
+    {
       "start": "2027-11-06",
       "end": "2027-11-07",
       "discipline": "TPRxKx",
@@ -1695,6 +1933,13 @@
       "discipline": "CAR",
       "name": "60th Volta a Ilha S. Miguel - By Azores Rallye",
       "url": "https://www.fpak.pt/calendario/2027-11-12-60th-volta-ilha-s-miguel-azores-rallye"
+    },
+    {
+      "start": "2027-11-12",
+      "end": "2027-11-13",
+      "discipline": "TRRAMAK",
+      "name": "Rampa Regional do Paul do Mar",
+      "url": "https://www.fpak.pt/calendario/2027-11-12-rampa-regional-do-paul-do-mar"
     },
     {
       "start": "2027-11-26",
